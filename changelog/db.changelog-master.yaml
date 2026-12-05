@@ -140,4 +140,7 @@ databaseChangeLog:
   - include:
       file: v1.3.0/27_vocational_feedback_analytics_indexes.sql
       relativeToChangelogFile: true
+  - include:
+      file: v1.3.0/28_swipe_cards_simple_explanation.sql
+      relativeToChangelogFile: true
 
