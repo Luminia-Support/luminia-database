@@ -143,4 +143,7 @@ databaseChangeLog:
   - include:
       file: v1.3.0/28_swipe_cards_simple_explanation.sql
       relativeToChangelogFile: true
+  - include:
+      file: v1.3.0/29_quest_complexity_level.sql
+      relativeToChangelogFile: true
 
