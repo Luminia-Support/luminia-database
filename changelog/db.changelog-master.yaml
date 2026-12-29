@@ -146,4 +146,7 @@ databaseChangeLog:
   - include:
       file: v1.3.0/29_quest_complexity_level.sql
       relativeToChangelogFile: true
+  - include:
+      file: v1.3.0/30_careers_featured_columns.sql
+      relativeToChangelogFile: true
 
