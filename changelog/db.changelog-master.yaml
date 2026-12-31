@@ -149,4 +149,10 @@ databaseChangeLog:
   - include:
       file: v1.3.0/30_careers_featured_columns.sql
       relativeToChangelogFile: true
+  - include:
+      file: v1.4.0/01_career_workshops_schema.sql
+      relativeToChangelogFile: true
+  - include:
+      file: v1.4.0/02_seed_workshop_software_engineering.sql
+      relativeToChangelogFile: true
 
